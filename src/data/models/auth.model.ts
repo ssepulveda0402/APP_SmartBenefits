@@ -8,12 +8,6 @@ export interface User {
   email: string;
   companyId: CompanyId;
   employeeCode: string;
-  avatarInitials: string;
-}
-
-export interface AuthCredentials {
-  username: string;
-  password: string;
 }
 
 export interface AuthSession {

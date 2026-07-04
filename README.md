@@ -82,7 +82,7 @@ src/
 │   └── profile/screens/       # Perfil de usuario
 ├── navigation/          # Navegación principal (stack + tabs)
 ├── shared/
-│   ├── components/      # Componentes reutilizables (logo de empresa, badges, loading)
+│   ├── components/      # Componentes reutilizables (logo de empresa, badges)
 │   └── theme/            # Design tokens: espaciado, tipografía, radios, colores base
 └── store/                # Estado global (Zustand)
 ```

@@ -32,7 +32,6 @@ export interface Benefit {
   coverageDetails: CoverageDetail[];
   maxCoveragePerEvent?: number;
   deductible?: number;
-  coinsurance?: number;
   annualLimit?: number;
   description: string;
 }

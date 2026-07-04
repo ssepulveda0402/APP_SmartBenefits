@@ -10,7 +10,6 @@ export interface DynamicField {
   key: string;
   label: string;
   value: string;
-  icon?: string;
 }
 
 export interface Beneficiary {
@@ -21,6 +20,4 @@ export interface Beneficiary {
   age: number;
   birthDate: string;
   dynamicFields: DynamicField[];
-  isPrimary: boolean;
-  coveragePercentage: number;
 }

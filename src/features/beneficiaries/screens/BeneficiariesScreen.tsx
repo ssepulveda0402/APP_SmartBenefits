@@ -206,11 +206,6 @@ const styles = StyleSheet.create({
     color: 'rgba(255,255,255,0.7)',
     marginTop: 2,
   },
-  statDivider: {
-    width: 1,
-    backgroundColor: 'rgba(255,255,255,0.2)',
-    marginHorizontal: spacing.sm,
-  },
   loadingContainer: {
     flex: 1,
     alignItems: 'center',
@@ -289,27 +284,6 @@ const styles = StyleSheet.create({
     fontSize: typography.fontSizes.xs,
     color: baseColors.gray500,
   },
-  primaryBadge: {
-    backgroundColor: baseColors.successLight,
-    paddingHorizontal: spacing.xs,
-    paddingVertical: 1,
-    borderRadius: radius.round,
-  },
-  primaryText: {
-    fontSize: typography.fontSizes.xs,
-    color: baseColors.success,
-    fontWeight: typography.fontWeights.semibold,
-  },
-  rightColumn: { alignItems: 'flex-end' },
-  coveragePercent: {
-    fontSize: typography.fontSizes.xl,
-    fontWeight: typography.fontWeights.bold,
-  },
-  coverageLabel: {
-    fontSize: typography.fontSizes.xs,
-    color: baseColors.gray400,
-  },
-  chevron: { marginTop: spacing.xs },
   expandedContent: { marginTop: spacing.sm },
   expandedDivider: {
     height: 1,
